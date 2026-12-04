@@ -1,81 +1,78 @@
+![Zabeeh Ullah — Full Stack Software Engineer](./assets/hero-banner.svg)
+
 <div align="center">
 
-<img src="assets/logo.png" alt="Zabeeh Ullah — Software Engineer" width="220"/>
+![Open to work](./assets/open-to-work.svg)
 
-![Zabeeh Ullah — Software Engineer, Full-Stack Web Developer](assets/hero.svg)
-
-[![Open to work](https://img.shields.io/badge/Open%20to%20work-Remote%20Full--Stack%20Internships-0040E0?style=for-the-badge&logo=rocket&logoColor=white)](https://pk.linkedin.com/in/zabeeh-ullah-1b6094382)
-
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=0040E0&center=true&vCenter=true&width=780&lines=Open%20to%20remote%20Full-Stack%20roles;19%20merged%20open-source%20fixes;Building%20FixNear%20%26%20ctxscan;React%20%C2%B7%20Node.js%20%C2%B7%20Express%20%C2%B7%20MongoDB;BS%20Computer%20Science%20%C2%B7%20CGPA%203.72)
-
-[![Hire me](https://img.shields.io/badge/Hire%20me-0040E0?style=for-the-badge&logo=minutemailer&logoColor=white)](mailto:zabeehullah2005@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://pk.linkedin.com/in/zabeeh-ullah-1b6094382)
-[![Portfolio](https://img.shields.io/badge/Portfolio-010F2B?style=for-the-badge&logo=vercel&logoColor=white)](https://zabeeh-ullah.netlify.app/)
-[![CV](https://img.shields.io/badge/CV-0080E0?style=for-the-badge&logo=readthedocs&logoColor=white)](https://zabeeh-ullah-dev.github.io/zabeeh-ullah-cv/)
-[![Merged OSS PRs](https://img.shields.io/badge/Merged%20OSS%20PRs-19-0080E0?style=for-the-badge&logo=github&logoColor=white)](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged&type=pullrequests)
-[![0x Hackathon Winner](https://img.shields.io/badge/0x%20Hackathon%20Winner-00C0E0?style=for-the-badge&logo=trophy&logoColor=white)](#-achievements)
+[![Portfolio](https://img.shields.io/badge/Portfolio-22d3ee?style=flat-square&logo=vercel&logoColor=white)](https://zabeeh-ullah.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zabeeh-ullah-1b6094382)
+[![Hire Me](https://img.shields.io/badge/Hire%20Me-3fb950?style=flat-square&logo=minutemailer&logoColor=white)](mailto:zabeehullah2005@gmail.com)
+[![GitHub Followers](https://img.shields.io/github/followers/Zabeeh-Ullah-Dev?style=flat-square&logo=github&label=Followers&color=161b22)](https://github.com/Zabeeh-Ullah-Dev?tab=followers)
+[![Merged OSS PRs](https://img.shields.io/badge/Merged%20OSS%20PRs-19-3b82f6?style=flat-square&logo=github&logoColor=white)](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged&type=pullrequests)
+[![0x Hackathon Winner](https://img.shields.io/badge/0x%20Hackathon%20Winner-3fb950?style=flat-square&logo=trophy&logoColor=white)](#-proof-of-work-open-source)
 
 </div>
 
-## 🏆 Achievements
+![Terminal](./assets/terminal-card.svg)
 
-**0x Hackathon Winner** · **19 merged open-source PRs** · **CGPA 3.72** (BS Computer Science)
+## 💼 Why Hire Me
 
-## 💼 Why hire me
-
-- ![Rocket](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png) **I ship full-stack web apps** — FixNear, a local services marketplace (React + Vite), and ctxscan, a Node.js CLI that budgets LLM context by exact token counts. Both are live on my GitHub, built end to end by me.
-- ![Hammer and Wrench](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png) **I fix the frameworks I build on** — **19 merged PRs** in other people's repos, across unslop-anything, flisk-cli, floe, recharts, geolens, rea-games and tabler-icons. Every one starts with a test that fails on `main`: proof first, smallest fix second.
-- ![Laptop](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png) **I learn by building** — 5th-semester BS Computer Science, CGPA 3.72, turning ideas into working, responsive web apps and improving them in the open.
-
-**Looking for:** Remote Full-Stack / MERN internships (3–6 months) · **Based in:** Peshawar, Pakistan (PKT) · remote-first
-
----
-
-## ✅ Proof of work: merged open source
-
-**19 merged PRs** in other people's repositories, verified against the live PR pages (Dec 2026).
-
-| Project | Merged fix | Why it mattered |
+| 🚀 Shipping End-to-End Full-Stack Apps | ⚡ Real-Time &amp; Secure Backend Architecture | 🧠 Strong CS &amp; Algorithmic Fundamentals |
 | --- | --- | --- |
-| **tabler-icons** | [#1788](https://github.com/tabler/tabler-icons/pull/1788) | new `sort-off` icon, matching the other `-off` icons |
-| **rea-games** | [#237](https://github.com/erkamyaman/rea-games/pull/237) · [#238](https://github.com/erkamyaman/rea-games/pull/238) · [#239](https://github.com/erkamyaman/rea-games/pull/239) | Mines playable by keyboard · 2048 best score survives reload · browser shortcuts no longer swallowed |
-| **geolens** | [#4258](https://github.com/geolens-io/geolens/pull/4258) | catalog home page stops preloading the ~399 KB map chunk |
-| **recharts** | [#8356](https://github.com/recharts/recharts/pull/8356) | keyboard zoom shortcuts announced to screen readers via `aria-keyshortcuts` |
-| **unslop-anything** | [#443](https://github.com/erkamyaman/unslop-anything/pull/443) · [#444](https://github.com/erkamyaman/unslop-anything/pull/444) · [#445](https://github.com/erkamyaman/unslop-anything/pull/445) · [#446](https://github.com/erkamyaman/unslop-anything/pull/446) · [#447](https://github.com/erkamyaman/unslop-anything/pull/447) · [#490](https://github.com/erkamyaman/unslop-anything/pull/490) · [#491](https://github.com/erkamyaman/unslop-anything/pull/491) · [#533](https://github.com/erkamyaman/unslop-anything/pull/533) · [#545](https://github.com/erkamyaman/unslop-anything/pull/545) | detector fixes: fake star ratings, false greetings, focus classes, filler phrases, vague links, log-call guards, numberless social proof, docs |
-| **flisk-cli** | [#175](https://github.com/flisk-sh/flisk-cli/pull/175) · [#260](https://github.com/flisk-sh/flisk-cli/pull/260) · [#263](https://github.com/flisk-sh/flisk-cli/pull/263) | dropped Compose port ranges surfaced instead of silently rewritten · dead doc links rewritten as plain text · PR area labels re-enabled with a parked-workflow inventory |
-| **floe** | [#1064](https://github.com/jannskiee/floe/pull/1064) | download progress no longer jumps to 100% before the last file is written |
+| I take products from idea to production: React frontends, Express APIs, and databases wired together and deployed. My chat app, TaskFlow, and FixNear are all full-stack systems I built and shipped myself, not tutorials. | Socket.io live messaging and presence, JWT auth, and hardened PHP/MySQL forms with SQL-injection and XSS protection. I design backends that stay correct under concurrent users and hostile input. | 5th-semester BS Computer Science, CGPA 3.72, learning by solving problems in C++ and JavaScript. I prove it in the open: **19 merged PRs** in other people's repositories, each one starting with a failing test. |
 
-Also landed: [emulate #463](https://github.com/vercel-labs/emulate/pull/463) (`actor.type` in Linear webhook payloads), merged with Co-Authored-By credit — my PR #449 was closed as superseded, so it is not counted in the 19 above.
+## 🚀 Featured Engineering Work
 
-[All merged PRs](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged&type=pullrequests) · [In review now](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Aopen&type=pullrequests) (clerk, flisk, Atomity)
+| Project | Stack | Problem solved |
+| --- | --- | --- |
+| **Real-Time Chat Application** | MERN Stack + Socket.io | Bi-directional instant messaging with JWT authentication, conversation management, and live online/offline status indicators, so users always see who is actually reachable. |
+| **AI-Powered Task Management App &amp; TaskFlow** | MERN Stack | Interactive productivity dashboards with real-time task state tracking and AI-assisted workflows, turning a static to-do list into a live picture of what is done, what is next, and what is blocked. |
+| **Job Application System** | PHP, MySQLi, Bootstrap 5 | A dynamic form builder with secure resume file uploads and built-in SQL injection and XSS protection, so applicant data stays safe even when the input cannot be trusted. |
+| **Charsadda Chappal E-Commerce &amp; Safar-e-Pakistan** | Frontend Web | Responsive commercial and travel platforms deployed on GitHub Pages, built to look sharp and load fast on the phones most customers actually use. |
 
----
+**Also shipped:** [FixNear](https://github.com/Zabeeh-Ullah-Dev/FixNear) — a local services marketplace (React + Vite) connecting people with electricians, plumbers, mechanics and technicians — and [ctxscan](https://github.com/Zabeeh-Ullah-Dev/ctxscan) — a Node.js CLI that budgets LLM context by exact token counts. More on my [portfolio](https://zabeeh-ullah.netlify.app/).
 
-## 👋 About me
+## ✅ Proof of work: open source
 
-I build **full-stack web applications**, and I keep asking one question: **how do I turn an idea into something people can actually use?**
+**19 merged PRs** in other people's repositories, verified against the live PR pages (Dec 2026) — across unslop-anything, flisk-cli, floe, recharts, geolens, rea-games and tabler-icons. Every fix starts with a test that fails on `main`: proof first, smallest fix second. [See all merged PRs](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged&type=pullrequests) · [In review now](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Aopen&type=pullrequests) (clerk, flisk, Atomity)
 
-- 🎓 **Now:** 5th-semester BS Computer Science at City University of Science and Information Technology, Peshawar — **CGPA 3.72**
-- 🔭 **Building:** [FixNear](https://github.com/Zabeeh-Ullah-Dev/FixNear) and [ctxscan](https://github.com/Zabeeh-Ullah-Dev/ctxscan)
-- 🌱 **Learning:** TypeScript, testing, and software engineering foundations — by building, not just reading
-- 💻 **Stack:** React, Node.js, Express.js, JavaScript, TypeScript, HTML, CSS, MongoDB, MySQL, PHP, WordPress
-- 📫 **Reach me:** [zabeehullah2005@gmail.com](mailto:zabeehullah2005@gmail.com) · [LinkedIn](https://pk.linkedin.com/in/zabeeh-ullah-1b6094382)
+## 🛠️ Tech Stack &amp; Toolbelt
 
-## 🛠️ Tech stack
+**Frontend**
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,mongodb,mysql,php,wordpress,cpp,python,git,github,vscode&theme=dark)
+**Backend &amp; Databases**
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/-Express.js-30363d?style=flat-square&logo=express&logoColor=white)
+![Socket.io](https://img.shields.io/badge/-Socket.io-30363d?style=flat-square&logo=socketdotio&logoColor=white)
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black)
 
-## 📊 GitHub stats
+**DevOps &amp; Tools**
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-30363d?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![npm](https://img.shields.io/badge/-npm-CB3837?style=flat-square&logo=npm&logoColor=white)
+![Netlify](https://img.shields.io/badge/-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/-GitHub%20Pages-30363d?style=flat-square&logo=githubpages&logoColor=white)
+
+## 📊 GitHub Activity
 
 <div align="center">
 
-![Zabeeh's GitHub stats](https://github-readme-stats.shion.dev/api?username=Zabeeh-Ullah-Dev&show_icons=true&title_color=00C0E0&icon_color=0080E0&text_color=FFFFFF&bg_color=010F2B&hide_border=true)
-![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=Zabeeh-Ullah-Dev&background=010F2B&border=010F2B&stroke=0080E0&ring=00C0E0&fire=00FFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00C0E0&sideLabels=00C0E0&dates=BFE9FF)
-![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=Zabeeh-Ullah-Dev&layout=compact&title_color=00C0E0&text_color=FFFFFF&bg_color=010F2B&hide_border=true)
+![Zabeeh's GitHub stats](https://github-readme-stats.shion.dev/api?username=Zabeeh-Ullah-Dev&show_icons=true&title_color=22D3EE&icon_color=3B82F6&text_color=C9D1D9&bg_color=0D1117&hide_border=true)
+![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=Zabeeh-Ullah-Dev&background=0D1117&border=30363D&stroke=3B82F6&ring=22D3EE&fire=3FB950&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=22D3EE&sideLabels=8B949E&dates=8B949E)
+![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=Zabeeh-Ullah-Dev&layout=compact&title_color=22D3EE&text_color=C9D1D9&bg_color=0D1117&hide_border=true)
 
 </div>
 
-## 🐍 Contribution snake
+## 🐍 Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zabeeh-Ullah-Dev/Zabeeh-Ullah-Dev/output/github-contribution-grid-snake-dark.svg" />
@@ -83,20 +80,14 @@ I build **full-stack web applications**, and I keep asking one question: **how d
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Zabeeh-Ullah-Dev/Zabeeh-Ullah-Dev/output/github-contribution-grid-snake.svg" />
 </picture>
 
-## 🚀 Projects
-
 <div align="center">
 
-[![FixNear](https://github-readme-stats.shion.dev/api/pin/?username=Zabeeh-Ullah-Dev&repo=FixNear&title_color=00C0E0&text_color=FFFFFF&bg_color=010F2B&hide_border=true)](https://github.com/Zabeeh-Ullah-Dev/FixNear)
-[![ctxscan](https://github-readme-stats.shion.dev/api/pin/?username=Zabeeh-Ullah-Dev&repo=ctxscan&title_color=00C0E0&text_color=FFFFFF&bg_color=010F2B&hide_border=true)](https://github.com/Zabeeh-Ullah-Dev/ctxscan)
+<img src="assets/logo.png" alt="Zabeeh Ullah" width="180"/>
+
+### 📫 Let's build something
+
+📧 [zabeehullah2005@gmail.com](mailto:zabeehullah2005@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/zabeeh-ullah-1b6094382) · 🌐 [Portfolio](https://zabeeh-ullah.netlify.app/) · 📄 [CV](https://zabeeh-ullah-dev.github.io/zabeeh-ullah-cv/)
+
+*Have an interesting project, idea, or opportunity? Let's connect and build something meaningful together.*
 
 </div>
-
-- **[FixNear](https://github.com/Zabeeh-Ullah-Dev/FixNear)** — React local services finder for electricians, plumbers, mechanics and technicians.
-- **[ctxscan](https://github.com/Zabeeh-Ullah-Dev/ctxscan)** — see which files your repo should actually send to an LLM: exact token counts, dependency-aware ranking, and a paste-ready context bundle that fits your budget.
-
-## 📫 Contact
-
-- 📧 [zabeehullah2005@gmail.com](mailto:zabeehullah2005@gmail.com)
-- 💼 [LinkedIn](https://pk.linkedin.com/in/zabeeh-ullah-1b6094382)
-- 🌐 [Portfolio](https://zabeeh-ullah.netlify.app/) · [CV](https://zabeeh-ullah-dev.github.io/zabeeh-ullah-cv/)
