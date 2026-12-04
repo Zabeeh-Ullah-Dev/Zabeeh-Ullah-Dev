@@ -1,27 +1,102 @@
-# 💫 About Me:
-Zabeeh Ullah | Software Engineer & Web Developer<br><br>I'm Zabeeh Ullah, a Software Engineer and Web Developer based in Peshawar, Khyber Pakhtunkhwa, Pakistan. I'm currently pursuing my BS in Computer Science (5th Semester) at City University of Science and Information Technology, Peshawar.<br><br>I enjoy turning ideas into functional, user-friendly web applications. My focus is on building responsive websites, clean user interfaces, and practical digital solutions with reliable functionality. I believe in learning by building, solving real-world problems, and continuously improving my technical skills.<br><br>Technical Skills<br><br>- Programming Languages: HTML, CSS, JavaScript, PHP, C++, Python<br>- Database: MySQL, MongoDB<br>- CMS: WordPress<br>- Areas of Interest: Front-End Development, Back-End Development, Full-Stack Development, Software Engineering<br><br> What I'm Working Towards<br><br>I'm continuously exploring new technologies, developing personal projects, and strengthening my software engineering foundations. My long-term ambition is to contribute to impactful products and work with leading technology companies such as Google, Microsoft, Amazon, Meta, and other global tech innovators.<br><br>I'm particularly interested in writing clean, maintainable code, building useful applications, and collaborating with developers who share a passion for technology.<br><br>Connect With Me<br><br>- Portfolio: https://zabeeh-ullah.netlify.app/#<br>- CV / Resume: https://zabeeh-ullah-dev.github.io/zabeeh-ullah-cv/<br>- LinkedIn: https://linkedin.com/in/zabeeh-ullah-1b6094382/<br>- GitHub: https://github.com/Zabeeh-Ullah-Dev<br><br>I'm always open to connecting, collaborating, and learning from other developers.<br><br>Have an interesting project, idea, or opportunity? Let's connect and build something meaningful together.
+<div align="center">
 
+<img src="assets/logo.png" alt="Zabeeh Ullah — Software Engineer" width="220"/>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/zabeeh.ullah.894652) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://linkedin.com/in/zabeeh-ullah-1b6094382/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:zabeehullah2005@gmail.com) 
+![Zabeeh Ullah — Software Engineer, Full-Stack Web Developer](assets/hero.svg)
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Alibaba Cloud](https://img.shields.io/badge/AlibabaCloud-%23FF6701.svg?style=for-the-badge&logo=alibabacloud&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Semantic UI React](https://img.shields.io/badge/Semantic%20UI%20React-%2335BDB2.svg?style=for-the-badge&logo=SemanticUIReact&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![Apache Ant](https://img.shields.io/badge/Apache%20Ant-A81C7D?style=for-the-badge&logo=Apache%20Ant&logoColor=white) ![Apache Flink](https://img.shields.io/badge/Apache%20Flink-E6526F?style=for-the-badge&logo=Apache%20Flink&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge&logo=appwrite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![Sketch Up](https://img.shields.io/badge/SketchUp-005F9E?style=for-the-badge&logo=sketchup&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Zabeeh-Ullah-Dev&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Zabeeh-Ullah-Dev&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Zabeeh-Ullah-Dev&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![Open to work](https://img.shields.io/badge/Open%20to%20work-Remote%20Full--Stack%20Internships-0040E0?style=for-the-badge&logo=rocket&logoColor=white)](https://pk.linkedin.com/in/zabeeh-ullah-1b6094382)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Zabeeh-Ullah-Dev&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=0040E0&center=true&vCenter=true&width=780&lines=Open%20to%20remote%20Full-Stack%20roles;18%20merged%20open-source%20fixes;Building%20FixNear%20%26%20ctxscan;React%20%C2%B7%20Node.js%20%C2%B7%20Express%20%C2%B7%20MongoDB;BS%20Computer%20Science%20%C2%B7%20CGPA%203.72)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+[![Hire me](https://img.shields.io/badge/Hire%20me-0040E0?style=for-the-badge&logo=minutemailer&logoColor=white)](mailto:zabeehullah2005@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://pk.linkedin.com/in/zabeeh-ullah-1b6094382)
+[![Portfolio](https://img.shields.io/badge/Portfolio-010F2B?style=for-the-badge&logo=vercel&logoColor=white)](https://zabeeh-ullah.netlify.app/)
+[![CV](https://img.shields.io/badge/CV-0080E0?style=for-the-badge&logo=readthedocs&logoColor=white)](https://zabeeh-ullah-dev.github.io/zabeeh-ullah-cv/)
+[![Merged OSS PRs](https://img.shields.io/badge/Merged%20OSS%20PRs-18-0080E0?style=for-the-badge&logo=github&logoColor=white)](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged&type=pullrequests)
+[![0x Hackathon Winner](https://img.shields.io/badge/0x%20Hackathon%20Winner-00C0E0?style=for-the-badge&logo=trophy&logoColor=white)](#-achievements)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Zabeeh-Ullah-Dev&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
+
+## 🏆 Achievements
+
+**0x Hackathon Winner** · **18 merged open-source PRs** · **CGPA 3.72** (BS Computer Science)
+
+## 💼 Why hire me
+
+- ![Rocket](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png) **I ship full-stack web apps** — FixNear, a local services marketplace (React + Vite), and ctxscan, a Node.js CLI that budgets LLM context by exact token counts. Both are live on my GitHub, built end to end by me.
+- ![Hammer and Wrench](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png) **I fix the frameworks I build on** — **18 merged PRs** in other people's repos, across unslop-anything, flisk-cli, floe, recharts, geolens, rea-games and tabler-icons. Every one starts with a test that fails on `main`: proof first, smallest fix second.
+- ![Laptop](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png) **I learn by building** — 5th-semester BS Computer Science, CGPA 3.72, turning ideas into working, responsive web apps and improving them in the open.
+
+**Looking for:** Remote Full-Stack / MERN internships (3–6 months) · **Based in:** Peshawar, Pakistan (PKT) · remote-first
 
 ---
-[![](https://komarev.com/ghpvc/?username=Zabeeh-Ullah-Dev&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## ✅ Proof of work: merged open source
+
+**18 merged PRs** in other people's repositories, verified against the live PR pages (Dec 2026).
+
+| Project | Merged fix | Why it mattered |
+| --- | --- | --- |
+| **tabler-icons** | [#1788](https://github.com/tabler/tabler-icons/pull/1788) | new `sort-off` icon, matching the other `-off` icons |
+| **rea-games** | [#237](https://github.com/erkamyaman/rea-games/pull/237) · [#238](https://github.com/erkamyaman/rea-games/pull/238) · [#239](https://github.com/erkamyaman/rea-games/pull/239) | Mines playable by keyboard · 2048 best score survives reload · browser shortcuts no longer swallowed |
+| **geolens** | [#4258](https://github.com/geolens-io/geolens/pull/4258) | catalog home page stops preloading the ~399 KB map chunk |
+| **recharts** | [#8356](https://github.com/recharts/recharts/pull/8356) | keyboard zoom shortcuts announced to screen readers via `aria-keyshortcuts` |
+| **unslop-anything** | [#443](https://github.com/erkamyaman/unslop-anything/pull/443) · [#444](https://github.com/erkamyaman/unslop-anything/pull/444) · [#445](https://github.com/erkamyaman/unslop-anything/pull/445) · [#446](https://github.com/erkamyaman/unslop-anything/pull/446) · [#447](https://github.com/erkamyaman/unslop-anything/pull/447) · [#490](https://github.com/erkamyaman/unslop-anything/pull/490) · [#491](https://github.com/erkamyaman/unslop-anything/pull/491) · [#533](https://github.com/erkamyaman/unslop-anything/pull/533) · [#545](https://github.com/erkamyaman/unslop-anything/pull/545) | detector fixes: fake star ratings, false greetings, focus classes, filler phrases, vague links, log-call guards, numberless social proof, docs |
+| **flisk-cli** | [#175](https://github.com/flisk-sh/flisk-cli/pull/175) · [#260](https://github.com/flisk-sh/flisk-cli/pull/260) | dropped Compose port ranges surfaced instead of silently rewritten · dead doc links rewritten as plain text |
+| **floe** | [#1064](https://github.com/jannskiee/floe/pull/1064) | download progress no longer jumps to 100% before the last file is written |
+
+Also landed: [emulate #463](https://github.com/vercel-labs/emulate/pull/463) (`actor.type` in Linear webhook payloads), merged with Co-Authored-By credit — my PR #449 was closed as superseded, so it is not counted in the 18 above.
+
+[All merged PRs](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged&type=pullrequests) · [In review now](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Aopen&type=pullrequests) (clerk, flisk, Atomity)
+
+---
+
+## 👋 About me
+
+I build **full-stack web applications**, and I keep asking one question: **how do I turn an idea into something people can actually use?**
+
+- 🎓 **Now:** 5th-semester BS Computer Science at City University of Science and Information Technology, Peshawar — **CGPA 3.72**
+- 🔭 **Building:** [FixNear](https://github.com/Zabeeh-Ullah-Dev/FixNear) and [ctxscan](https://github.com/Zabeeh-Ullah-Dev/ctxscan)
+- 🌱 **Learning:** TypeScript, testing, and software engineering foundations — by building, not just reading
+- 💻 **Stack:** React, Node.js, Express.js, JavaScript, TypeScript, HTML, CSS, MongoDB, MySQL, PHP, WordPress
+- 📫 **Reach me:** [zabeehullah2005@gmail.com](mailto:zabeehullah2005@gmail.com) · [LinkedIn](https://pk.linkedin.com/in/zabeeh-ullah-1b6094382)
+
+## 🛠️ Tech stack
+
+![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,mongodb,mysql,php,wordpress,cpp,python,git,github,vscode&theme=dark)
+
+## 📊 GitHub stats
+
+<div align="center">
+
+![Zabeeh's GitHub stats](https://github-readme-stats.shion.dev/api?username=Zabeeh-Ullah-Dev&show_icons=true&title_color=00C0E0&icon_color=0080E0&text_color=FFFFFF&bg_color=010F2B&hide_border=true)
+![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=Zabeeh-Ullah-Dev&background=010F2B&border=010F2B&stroke=0080E0&ring=00C0E0&fire=00FFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00C0E0&sideLabels=00C0E0&dates=BFE9FF)
+![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=Zabeeh-Ullah-Dev&layout=compact&title_color=00C0E0&text_color=FFFFFF&bg_color=010F2B&hide_border=true)
+
+</div>
+
+## 🐍 Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zabeeh-Ullah-Dev/Zabeeh-Ullah-Dev/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zabeeh-Ullah-Dev/Zabeeh-Ullah-Dev/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Zabeeh-Ullah-Dev/Zabeeh-Ullah-Dev/output/github-contribution-grid-snake.svg" />
+</picture>
+
+## 🚀 Projects
+
+<div align="center">
+
+[![FixNear](https://github-readme-stats.shion.dev/api/pin/?username=Zabeeh-Ullah-Dev&repo=FixNear&title_color=00C0E0&text_color=FFFFFF&bg_color=010F2B&hide_border=true)](https://github.com/Zabeeh-Ullah-Dev/FixNear)
+[![ctxscan](https://github-readme-stats.shion.dev/api/pin/?username=Zabeeh-Ullah-Dev&repo=ctxscan&title_color=00C0E0&text_color=FFFFFF&bg_color=010F2B&hide_border=true)](https://github.com/Zabeeh-Ullah-Dev/ctxscan)
+
+</div>
+
+- **[FixNear](https://github.com/Zabeeh-Ullah-Dev/FixNear)** — React local services finder for electricians, plumbers, mechanics and technicians.
+- **[ctxscan](https://github.com/Zabeeh-Ullah-Dev/ctxscan)** — see which files your repo should actually send to an LLM: exact token counts, dependency-aware ranking, and a paste-ready context bundle that fits your budget.
+
+## 📫 Contact
+
+- 📧 [zabeehullah2005@gmail.com](mailto:zabeehullah2005@gmail.com)
+- 💼 [LinkedIn](https://pk.linkedin.com/in/zabeeh-ullah-1b6094382)
+- 🌐 [Portfolio](https://zabeeh-ullah.netlify.app/) · [CV](https://zabeeh-ullah-dev.github.io/zabeeh-ullah-cv/)
