@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Zabeeh Ullah — Full Stack Software Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#0a1a2e"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0.85" cy="0.35" r="0.55">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="0.12" cy="0.95" r="0.5">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f0f6fc"/>
+      <stop offset="0.55" stop-color="#a5f3fc"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="flowGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#3fb950"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#30363d" stroke-opacity="0.32" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <style>
+    .flow { stroke-dasharray: 7 9; animation: dash 1.4s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -32; } }
+    .ping { animation: ping 2.4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes ping { 0% { transform: scale(0.6); opacity: 0.7; } 100% { transform: scale(2.1); opacity: 0; } }
+    .pulse-dot { animation: blinkdot 1.8s ease-in-out infinite; }
+    @keyframes blinkdot { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    text { font-family: "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+
+  <rect width="1200" height="360" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="360" rx="16" fill="url(#glowCyan)"/>
+  <rect width="1200" height="360" rx="16" fill="url(#glowBlue)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="15" fill="none" stroke="#30363d" stroke-width="1"/>
+
+  <!-- status badge -->
+  <rect x="56" y="46" width="208" height="32" rx="16" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.6" stroke-width="1"/>
+  <circle cx="78" cy="62" r="5" fill="#3fb950" class="pulse-dot"/>
+  <text x="94" y="67" font-size="13" font-weight="700" letter-spacing="2" fill="#3fb950">SHIPPING TO PROD</text>
+
+  <!-- identity -->
+  <text x="56" y="160" font-size="66" font-weight="700" fill="url(#nameGrad)">Zabeeh Ullah</text>
+  <text x="56" y="202" font-size="23" font-weight="600" fill="#58a6ff">Full Stack Software Engineer</text>
+  <text x="56" y="234" font-size="23" font-weight="600" fill="#22d3ee">MERN Stack &amp; Real-Time Systems</text>
+  <text x="56" y="276" font-size="16" fill="#8b949e">Peshawar, Pakistan  ·  Remote-first  ·  Open to freelance</text>
+
+  <!-- system node network -->
+  <g>
+    <line x1="950" y1="180" x2="812" y2="84" stroke="url(#flowGrad)" stroke-width="2" class="flow"/>
+    <line x1="950" y1="180" x2="1088" y2="84" stroke="url(#flowGrad)" stroke-width="2" class="flow"/>
+    <line x1="950" y1="180" x2="812" y2="278" stroke="url(#flowGrad)" stroke-width="2" class="flow"/>
+    <line x1="950" y1="180" x2="1088" y2="278" stroke="url(#flowGrad)" stroke-width="2" class="flow"/>
+
+    <circle cx="950" cy="180" r="34" fill="none" stroke="#22d3ee" stroke-width="1.5" class="ping"/>
+    <circle cx="950" cy="180" r="34" fill="#161b22" stroke="#22d3ee" stroke-width="2"/>
+    <text x="950" y="186" font-size="16" font-weight="700" fill="#f0f6fc" text-anchor="middle">API</text>
+
+    <circle cx="810" cy="80" r="27" fill="#161b22" stroke="#22d3ee" stroke-width="2"/>
+    <text x="810" y="85" font-size="13" font-weight="700" fill="#22d3ee" text-anchor="middle">R</text>
+    <text x="810" y="126" font-size="13" font-weight="600" fill="#c9d1d9" text-anchor="middle">React</text>
+    <text x="810" y="144" font-size="11" fill="#8b949e" text-anchor="middle">UI</text>
+
+    <circle cx="1090" cy="80" r="27" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+    <text x="1090" y="85" font-size="13" font-weight="700" fill="#3fb950" text-anchor="middle">N</text>
+    <text x="1090" y="126" font-size="13" font-weight="600" fill="#c9d1d9" text-anchor="middle">Node.js</text>
+    <text x="1090" y="144" font-size="11" fill="#8b949e" text-anchor="middle">runtime</text>
+
+    <circle cx="810" cy="282" r="27" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+    <text x="810" y="287" font-size="13" font-weight="700" fill="#3fb950" text-anchor="middle">M</text>
+    <text x="810" y="328" font-size="13" font-weight="600" fill="#c9d1d9" text-anchor="middle">MongoDB</text>
+    <text x="810" y="346" font-size="11" fill="#8b949e" text-anchor="middle">data</text>
+
+    <circle cx="1090" cy="282" r="27" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+    <text x="1090" y="287" font-size="13" font-weight="700" fill="#58a6ff" text-anchor="middle">S</text>
+    <text x="1090" y="328" font-size="13" font-weight="600" fill="#c9d1d9" text-anchor="middle">Socket.io</text>
+    <text x="1090" y="346" font-size="11" fill="#8b949e" text-anchor="middle">real-time</text>
+  </g>
+</svg>
