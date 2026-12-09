@@ -8,7 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zabeeh-ullah-1b6094382)
 [![Hire Me](https://img.shields.io/badge/Hire%20Me-3fb950?style=flat-square&logo=minutemailer&logoColor=white)](mailto:zabeehullah2005@gmail.com)
 [![GitHub Followers](https://img.shields.io/github/followers/Zabeeh-Ullah-Dev?style=flat-square&logo=github&label=Followers&color=161b22)](https://github.com/Zabeeh-Ullah-Dev?tab=followers)
-[![Merged OSS PRs](https://img.shields.io/badge/Merged%20OSS%20PRs-30-3b82f6?style=flat-square&logo=github&logoColor=white)](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged&type=pullrequests)
+[![Merged OSS PRs](https://img.shields.io/badge/Merged%20OSS%20PRs-32-3b82f6?style=flat-square&logo=github&logoColor=white)](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged&type=pullrequests)
 [![0x Hackathon Winner](https://img.shields.io/badge/0x%20Hackathon%20Winner-3fb950?style=flat-square&logo=trophy&logoColor=white)](#-proof-of-work-open-source)
 
 </div>
@@ -19,7 +19,7 @@
 
 | 🚀 Shipping End-to-End Full-Stack Apps | ⚡ Real-Time &amp; Secure Backend Architecture | 🧠 Strong CS &amp; Algorithmic Fundamentals |
 | --- | --- | --- |
-| I take products from idea to production: React frontends, Express APIs, and databases wired together and deployed. My chat app, TaskFlow, and FixNear are all full-stack systems I built and shipped myself, not tutorials. | Socket.io live messaging and presence, JWT auth, and hardened PHP/MySQL forms with SQL-injection and XSS protection. I design backends that stay correct under concurrent users and hostile input. | 5th-semester BS Computer Science, CGPA 3.72, learning by solving problems in C++ and JavaScript. I prove it in the open: **30 merged PRs** in other people's repositories, each one starting with a failing test. |
+| I take products from idea to production: React frontends, Express APIs, and databases wired together and deployed. My chat app, TaskFlow, and FixNear are all full-stack systems I built and shipped myself, not tutorials. | Socket.io live messaging and presence, JWT auth, and hardened PHP/MySQL forms with SQL-injection and XSS protection. I design backends that stay correct under concurrent users and hostile input. | 5th-semester BS Computer Science, CGPA 3.72, learning by solving problems in C++ and JavaScript. I prove it in the open: **32 merged PRs** in other people's repositories, each one starting with a failing test. |
 
 ## 🚀 Featured Engineering Work
 
@@ -34,7 +34,7 @@
 
 ## ✅ Proof of work: open source
 
-**30 merged PRs** in other people's repositories, verified against the live PR pages (Dec 2026) — across unslop-anything, flisk-cli, floe, recharts, geolens, rea-games, tabler-icons and atomity-cms. Every fix starts with a test that fails on `main`: proof first, smallest fix second. [See all merged PRs](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged&type=pullrequests) · [In review now](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Aopen&type=pullrequests) (clerk, flisk, Atomity)
+**32 merged PRs** in other people's repositories, verified against the live PR pages (Dec 2026) — across unslop-anything, flisk-cli, floe, recharts, geolens, rea-games, tabler-icons and atomity-cms. Every fix starts with a test that fails on `main`: proof first, smallest fix second. [See all merged PRs](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged&type=pullrequests) · [In review now](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Aopen&type=pullrequests) (clerk, flisk, Atomity)
 
 ## 🛠️ Tech Stack &amp; Toolbelt
 
