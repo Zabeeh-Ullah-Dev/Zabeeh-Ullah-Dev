@@ -28,7 +28,7 @@
     <text x="32" y="306" fill="#c9d1d9">charsadda-chappal/  safar-e-pakistan/  fixnear/  ctxscan/</text>
 
     <text x="32" y="340"><tspan fill="#3fb950" font-weight="700">$ </tspan><tspan fill="#22d3ee">git log --merges --oneline | wc -l</tspan></text>
-    <text x="32" y="366" fill="#3fb950">33 merged open-source PRs</text>
+    <text x="32" y="366" fill="#3fb950">34 merged open-source PRs</text>
 
     <text x="32" y="400"><tspan fill="#3fb950" font-weight="700">$ </tspan><tspan fill="#22d3ee">echo $FOCUS</tspan></text>
     <text x="32" y="426" fill="#c9d1d9">real-time systems · secure backends · clean, shipped code</text>
