@@ -1,6 +1,16 @@
 ![Zabeeh Ullah — Full Stack Software Engineer](./assets/hero-banner.svg)
 
-<div align="center">
+## Open source & GSoC 2027
+
+I'm a computer science student building with React, JavaScript, Node.js and Socket.IO. I'm exploring GSoC 2027 and interested in open-source real-time communication, including Jitsi.
+
+### Selected merged contributions
+
+- [Recharts #8563](https://github.com/recharts/recharts/pull/8563): Render Brush panoramas with React context instead of cloning.
+- [Recharts #8356](https://github.com/recharts/recharts/pull/8356): Add aria-keyshortcuts for the keyboard zoom gesture.
+- [flisk-sh/code #776](https://github.com/flisk-sh/code/pull/776): Fix browser and folder openers for Windows and WSL.
+
+  <div align="center">
 
 ![Open to work](./assets/open-to-work.svg)
 
