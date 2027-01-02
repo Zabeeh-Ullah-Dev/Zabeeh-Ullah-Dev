@@ -17,11 +17,11 @@
 </div>
 
 <p align="center">
-  <a href="https://zabeeh-ullah.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/zabeeh-ullah-1b6094382/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://zabeeh-ullah-dev.github.io/zabeeh-ullah-cv/"><img src="https://img.shields.io/badge/Resume-30363D?style=for-the-badge&logo=readme&logoColor=white" alt="Resume"></a>
-  <a href="mailto:zabeehullah2005@gmail.com"><img src="https://img.shields.io/badge/Hire%20me-238636?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire me"></a>
-  <a href="https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged+-user%3AZabeeh-Ullah-Dev&amp;type=pullrequests"><img src="https://img.shields.io/badge/106%20OSS%20merges-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="106 OSS merges"></a>
+  <a href="https://zabeeh-ullah.netlify.app/"><img src="./assets/native-action-portfolio.svg" alt="Portfolio" width="159"></a>
+  <a href="https://www.linkedin.com/in/zabeeh-ullah-1b6094382/"><img src="./assets/native-action-linkedin.svg" alt="LinkedIn" width="159"></a>
+  <a href="https://zabeeh-ullah-dev.github.io/zabeeh-ullah-cv/"><img src="./assets/native-action-resume.svg" alt="Resume" width="159"></a>
+  <a href="mailto:zabeehullah2005@gmail.com"><img src="./assets/native-action-hire.svg" alt="Hire me" width="159"></a>
+  <a href="https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged+-user%3AZabeeh-Ullah-Dev&amp;type=pullrequests"><img src="./assets/native-action-merges.svg" alt="106 OSS merges" width="159"></a>
 </p>
 
 <a href="https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged+-user%3AZabeeh-Ullah-Dev&amp;type=pullrequests">
@@ -104,6 +104,10 @@ Much of this work used AI-assisted development and testing. The linked PRs show 
 <div align="center"><img src="./assets/native-section-flow.svg" alt="" width="100%"></div>
 
 <h2 align="center">Featured projects</h2>
+
+<div align="center"><a href="https://zabeeh-ullah.netlify.app/"><img src="./assets/native-project-showcase.svg" alt="Rotating preview of FixNear, CodeVerse, SlayYourDay, ExpenseSplit, Exact LMS and ctxscan; open the full portfolio." width="100%"></a></div>
+
+<p align="center"><sub>Rotating showcase: actual portfolio screenshots, plus an illustrated ctxscan command. Select a project below to open its demo or source.</sub></p>
 
 <div align="center">
 <a href="https://fixnear-flax.vercel.app/"><img src="./assets/native-project-fixnear.svg" alt="FixNear — Local services" width="32%" /></a>
