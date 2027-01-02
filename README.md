@@ -1,18 +1,18 @@
 <div align="center">
-  <img src="./assets/native-hero.svg" width="100%" alt="Zabeeh Ullah, full-stack and MERN developer">
+  <img src="./assets/native-hero-motion.svg" width="100%" alt="Zabeeh Ullah, full-stack and MERN developer">
 </div>
 
 <a href="mailto:zabeehullah2005@gmail.com">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zabeeh-Ullah-Dev/Zabeeh-Ullah-Dev/main/assets/native-available-dark.svg">
-  <img src="./assets/native-available-light.svg" alt="Open to work: software engineering internships and paid web projects." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zabeeh-Ullah-Dev/Zabeeh-Ullah-Dev/main/assets/native-available-motion-dark.svg">
+  <img src="./assets/native-available-motion-light.svg" alt="Open to work: software engineering internships and paid web projects." width="100%">
 </picture>
 </a>
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zabeeh-Ullah-Dev/Zabeeh-Ullah-Dev/main/assets/native-intro-dark.svg">
-  <img src="./assets/native-intro-light.svg" alt="Building practical applications and contributing to open source" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zabeeh-Ullah-Dev/Zabeeh-Ullah-Dev/main/assets/native-intro-motion-dark.svg">
+  <img src="./assets/native-intro-motion-light.svg" alt="Animated introduction: practical applications, MERN technologies, and 106 external merged PRs" width="100%">
 </picture>
 </div>
 
@@ -26,8 +26,8 @@
 
 <a href="https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged+-user%3AZabeeh-Ullah-Dev&amp;type=pullrequests">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zabeeh-Ullah-Dev/Zabeeh-Ullah-Dev/main/assets/native-stats-dark.svg">
-  <img src="./assets/native-stats-light.svg" alt="106 external merged PRs, 118 total merged PRs, 15 external repositories, 32 open PRs" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zabeeh-Ullah-Dev/Zabeeh-Ullah-Dev/main/assets/native-stats-motion-dark.svg">
+  <img src="./assets/native-stats-motion-light.svg" alt="106 external merged PRs, 118 total merged PRs, 15 external repositories, 32 open PRs" width="100%">
 </picture>
 </a>
 
