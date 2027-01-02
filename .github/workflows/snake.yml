@@ -3,6 +3,16 @@
 # Standard Platane/snk setup, as used by thousands of GitHub profiles.
 name: Generate Snake
 
+# Several main pushes in quick succession used to start parallel runs that
+# raced to push the output branch, and the loser failed. Queue them instead:
+# one run at a time, with only the newest pending run kept.
+concurrency:
+  group: generate-snake-output
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
 on:
   # every day at midnight UTC — keeps the snake current
   schedule:
