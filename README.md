@@ -40,8 +40,21 @@
 </picture>
 </div>
 
-<p align="center">If you enjoy building useful software, debugging real issues and learning in public, use GitHub's <b>Follow</b> button to keep up with my work.<br />
-<a href="#featured-projects">Explore projects</a> · <a href="#proof-of-work-merged-open-source">See the actual merged PRs</a> · <a href="#technical-toolkit">Explore the toolkit</a></p>
+<p align="center"><b>Building useful software, documenting what breaks, and sharing what fixes it.</b><br />
+If you enjoy practical MERN apps, accessibility and developer tooling, use GitHub's <b>Follow</b> button to keep up with my open-source work.<br />
+<a href="#featured-projects">Explore projects</a> · <a href="#proof-of-work-merged-open-source">See merged fixes</a> · <a href="#technical-toolkit">Explore the toolkit</a></p>
+
+<h3 align="center">Start here · Developer field notes</h3>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><b>01 · Mobile UI</b><br />Measure the tap target, not just the icon.<br /><a href="https://github.com/flisk-sh/code/pull/784">Read the fix ↗</a></td>
+<td width="33%" valign="top"><b>02 · Accessibility</b><br />Test keyboard focus during exit animations.<br /><a href="https://github.com/mui/base-ui/pull/6491">Read the fix ↗</a></td>
+<td width="33%" valign="top"><b>03 · Developer tools</b><br />Make CLI commands agree on URL formatting.<br /><a href="https://github.com/flisk-sh/flisk-cli/pull/1605">Read the fix ↗</a></td>
+</tr>
+</table>
+
+<p align="center"><a href="https://github.com/Zabeeh-Ullah-Dev/Zabeeh-Ullah-Dev/blob/main/FIELD-NOTES.md"><b>Open the developer field notes ↗</b></a><br /><sub>Three practical debugging checklists, linked to real merged fixes and test evidence.</sub></p>
 
 <h2 align="center">Why work with me?</h2>
 
