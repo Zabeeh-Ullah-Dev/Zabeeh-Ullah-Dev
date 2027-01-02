@@ -38,14 +38,17 @@
 <table width="100%">
 <tr>
 <td width="33%" valign="top">
+<div align="center"><img src="./assets/native-icon-web.svg" width="64" alt=""></div>
 <h3>01 · Full-stack web apps</h3>
 React, Express, Node.js and MongoDB for practical applications, from accessible interfaces to backend APIs.
 </td>
 <td width="33%" valign="top">
+<div align="center"><img src="./assets/native-icon-git.svg" width="64" alt=""></div>
 <h3>02 · Open-source contributor</h3>
 <b>106 external merged PRs</b> across 15 repositories. My linked contributions include accessibility, regression testing and developer tooling.
 </td>
 <td width="33%" valign="top">
+<div align="center"><img src="./assets/native-icon-book.svg" width="64" alt=""></div>
 <h3>03 · Computer science student</h3>
 BS Computer Science at City University of Science &amp; Information Technology, Peshawar. <b>CGPA 3.72/4.00.</b>
 </td>
@@ -53,6 +56,8 @@ BS Computer Science at City University of Science &amp; Information Technology, 
 </table>
 
 <p align="center"><b>Based in:</b> Peshawar, Pakistan · <b>Looking for:</b> software engineering internships, open-source collaboration and paid web projects.</p>
+
+<div align="center"><img src="./assets/native-section-flow.svg" alt="" width="100%"></div>
 
 <h2 align="center">Proof of work: merged open source</h2>
 
@@ -72,6 +77,8 @@ Much of this work used AI-assisted development and testing. The linked PRs show 
 <a href="https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged+-user%3AZabeeh-Ullah-Dev&amp;type=pullrequests"><b>External merged PRs</b></a> · <a href="https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged&amp;type=pullrequests">All merged PRs</a> · <a href="https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Aopen&amp;type=pullrequests">Open PRs</a>
 </p>
 
+<div align="center"><img src="./assets/native-section-flow.svg" alt="" width="100%"></div>
+
 <h2 align="center">Technical toolkit</h2>
 
 <p align="center">
@@ -89,16 +96,25 @@ Much of this work used AI-assisted development and testing. The linked PRs show 
 **Tools:** Git · GitHub · npm · Vite · Vercel · Netlify · VS Code  
 **Engineering practice:** Accessibility · regression testing · continuous integration
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zabeeh-Ullah-Dev/Zabeeh-Ullah-Dev/main/assets/native-mern-flow-dark.svg">
+  <img src="./assets/native-mern-flow-light.svg" alt="Animated conceptual MERN request and response flow: React frontend, Express and Node.js API, MongoDB database." width="100%">
+</picture>
+
+<div align="center"><img src="./assets/native-section-flow.svg" alt="" width="100%"></div>
+
 <h2 align="center">Featured projects</h2>
 
-<p align="center">
-<a href="https://fixnear-flax.vercel.app/"><img src="https://img.shields.io/badge/FixNear-176B5D?style=for-the-badge&logo=react&logoColor=white" alt="FixNear"></a>
-<a href="https://learn-cpp-js-games.vercel.app/"><img src="https://img.shields.io/badge/CodeVerse-2454A6?style=for-the-badge&logo=javascript&logoColor=white" alt="CodeVerse"></a>
-<a href="https://slayyourday.vercel.app/"><img src="https://img.shields.io/badge/SlayYourDay-8250DF?style=for-the-badge&logo=react&logoColor=white" alt="SlayYourDay"></a>
-<a href="https://expensesplit-gamma.vercel.app/"><img src="https://img.shields.io/badge/ExpenseSplit-238636?style=for-the-badge&logo=react&logoColor=white" alt="ExpenseSplit"></a>
-<a href="https://lms-zabeeh.vercel.app/"><img src="https://img.shields.io/badge/Exact%20LMS-147D8A?style=for-the-badge&logo=react&logoColor=white" alt="Exact LMS"></a>
-<a href="https://github.com/Zabeeh-Ullah-Dev/ctxscan"><img src="https://img.shields.io/badge/ctxscan-2454A6?style=for-the-badge&logo=github&logoColor=white" alt="ctxscan"></a>
-</p>
+<div align="center">
+<a href="https://fixnear-flax.vercel.app/"><img src="./assets/native-project-fixnear.svg" alt="FixNear — Local services" width="32%" /></a>
+<a href="https://learn-cpp-js-games.vercel.app/"><img src="./assets/native-project-codeverse.svg" alt="CodeVerse — Programming &amp; DSA" width="32%" /></a>
+<a href="https://slayyourday.vercel.app/"><img src="./assets/native-project-slayyourday.svg" alt="SlayYourDay — Study planning" width="32%" /></a><br />
+<a href="https://expensesplit-gamma.vercel.app/"><img src="./assets/native-project-expensesplit.svg" alt="ExpenseSplit — Expense tracking" width="32%" /></a>
+<a href="https://lms-zabeeh.vercel.app/"><img src="./assets/native-project-exactlms.svg" alt="Exact LMS — Education" width="32%" /></a>
+<a href="https://github.com/Zabeeh-Ullah-Dev/ctxscan"><img src="./assets/native-project-ctxscan.svg" alt="ctxscan — Developer CLI" width="32%" /></a><br />
+</div>
+
+<p align="center"><a href="https://fixnear-flax.vercel.app/">FixNear</a> · <a href="https://learn-cpp-js-games.vercel.app/">CodeVerse</a> · <a href="https://slayyourday.vercel.app/">SlayYourDay</a> · <a href="https://expensesplit-gamma.vercel.app/">ExpenseSplit</a> · <a href="https://lms-zabeeh.vercel.app/">Exact LMS</a> · <a href="https://github.com/Zabeeh-Ullah-Dev/ctxscan">ctxscan</a></p>
 
 <details>
 <summary><b>Project details, live demos and source code</b></summary>
@@ -115,6 +131,8 @@ Much of this work used AI-assisted development and testing. The linked PRs show 
 </details>
 
 <p align="center"><a href="https://zabeeh-ullah.netlify.app/"><b>Explore my full project portfolio ↗</b></a></p>
+
+<div align="center"><img src="./assets/native-section-flow.svg" alt="" width="100%"></div>
 
 <h2 align="center">Contribution activity</h2>
 
