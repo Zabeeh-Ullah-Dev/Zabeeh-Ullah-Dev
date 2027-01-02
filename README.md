@@ -33,6 +33,16 @@
 
 <p align="right"><sub>Verified January 2, 2027 · 168 authored PRs</sub></p>
 
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zabeeh-Ullah-Dev/Zabeeh-Ullah-Dev/main/assets/native-follow-journey-dark.svg">
+  <img src="./assets/native-follow-journey-light.svg" alt="Follow my build journey: practical MERN projects, open-source bug fixes and developer tools" width="100%">
+</picture>
+</div>
+
+<p align="center">If you enjoy building useful software, debugging real issues and learning in public, use GitHub's <b>Follow</b> button to keep up with my work.<br />
+<a href="#featured-projects">Explore projects</a> · <a href="#proof-of-work-merged-open-source">See the actual merged PRs</a> · <a href="#technical-toolkit">Explore the toolkit</a></p>
+
 <h2 align="center">Why work with me?</h2>
 
 <table width="100%">
@@ -158,6 +168,8 @@ Much of this work used AI-assisted development and testing. The linked PRs show 
 <h2 align="center">Let's connect</h2>
 
 I'm exploring GSoC 2027 and real-time communication projects, and I'm interested in research-oriented engineering and practical software development.
+
+If my projects or contributions interest you, I would love to have you follow along as I build and learn. Feedback and collaboration are welcome.
 
 <p align="center">
 <a href="https://zabeeh-ullah.netlify.app/">Portfolio</a> · <a href="https://zabeeh-ullah-dev.github.io/zabeeh-ullah-cv/">Resume</a> · <a href="https://www.linkedin.com/in/zabeeh-ullah-1b6094382/">LinkedIn</a> · <a href="https://www.upwork.com/freelancers/~0179472960fdde189b">Upwork</a> · <a href="mailto:zabeehullah2005@gmail.com">Email</a>
