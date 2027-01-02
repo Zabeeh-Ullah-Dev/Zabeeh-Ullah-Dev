@@ -1,73 +1,71 @@
-![Zabeeh Ullah, full-stack developer and open-source contributor](./assets/signature-hero.svg)
+![Zabeeh Ullah, software engineer and MERN stack developer](./assets/studio-hero.webp)
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-506BBD?style=for-the-badge&logo=vercel&logoColor=white)](https://zabeeh-ullah.netlify.app/)
-[![Resume](https://img.shields.io/badge/CV%20%2F%20RESUME-B7F4D9?style=for-the-badge&logo=readme&logoColor=101A28)](https://zabeeh-ullah-dev.github.io/zabeeh-ullah-cv/)
+[![Portfolio](https://img.shields.io/badge/VIEW%20PORTFOLIO-FB9565?style=for-the-badge&logo=vercel&logoColor=111316)](https://zabeeh-ullah.netlify.app/)
+[![CV](https://img.shields.io/badge/RESUME-24262B?style=for-the-badge&logo=readme&logoColor=white)](https://zabeeh-ullah-dev.github.io/zabeeh-ullah-cv/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zabeeh-ullah-1b6094382/)
-[![Email](https://img.shields.io/badge/CONTACT-202B3C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zabeehullah2005@gmail.com)
-
-**[Open-source work](#open-source-impact) · [Featured projects](#selected-work) · [Tech stack](#developer-toolkit)**
+[![Contact](https://img.shields.io/badge/CONTACT-24262B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zabeehullah2005@gmail.com)
 
 </div>
 
-## About me
+**Zabeeh Ullah · Full-stack software engineer · Peshawar, Pakistan.**  
+BS Computer Science at CUSIT · CGPA **3.72/4.00**. I build React interfaces, Node.js APIs and developer tools, with an interest in accessibility and open-source collaboration.
 
-I'm a BS Computer Science student at City University of Science & Information Technology, Peshawar (**CGPA 3.72/4.00**). My focus is full-stack software engineering with React, JavaScript, TypeScript, Node.js and MongoDB, along with accessibility, developer tooling and real-time applications.
+[Selected work](#selected-work) · [Open-source contributions](#open-source-contributions) · [Technical toolkit](#technical-toolkit)
 
-I'm exploring GSoC 2027 and open-source real-time communication projects, including Jitsi. I'm open to software engineering internships and paid web-development projects.
+[![106 external merged PRs, 118 total merged PRs, 15 external repositories and 32 open PRs. Verified January 2, 2027.](./assets/studio-impact.webp)](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged+-user%3AZabeeh-Ullah-Dev&type=pullrequests)
 
-## Open-source impact
-
-[![Open-source contribution snapshot: 106 external merges, 118 total merged PRs, 15 external repositories, 32 open PRs](./assets/signature-impact.svg)](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged+-user%3AZabeeh-Ullah-Dev&type=pullrequests)
-
-![Distribution of external merged PRs: Flisk CLI 54, unslop-anything 16, Flisk Code 7, other 12 repositories 29](./assets/signature-repos.svg)
-
-**106 external merged PRs** across **15 external repositories**, verified January 2, 2027. In total: **168 authored PRs**, 118 merged (12 in my own repositories), 32 open and 18 closed without a merge.
-
-Much of this work used AI-assisted development and testing. The linked pull requests provide the actual changes, review history and test evidence.
-
-| Project | Selected merged contribution |
-| --- | --- |
-| **Flisk Code** | [#784](https://github.com/flisk-sh/code/pull/784) · Improved mobile composer touch targets; seven controls grew from 28px to 44px in synthetic browser checks, without changing desktop layout. |
-| **Flisk CLI** | [#1605](https://github.com/flisk-sh/flisk-cli/pull/1605) · Aligned default HTTP port formatting for local service routes, with regression coverage. |
-| **Base UI** | [#6491](https://github.com/mui/base-ui/pull/6491) · Restored focus to the Select trigger when shift-tabbing out of a closing popup. |
-| **Recharts** | [#8563](https://github.com/recharts/recharts/pull/8563) · Switched Brush panorama rendering from element cloning to context. |
-| **Recharts** | [#8356](https://github.com/recharts/recharts/pull/8356) · Exposed keyboard zoom shortcuts via ARIA. |
-| **Flisk Code** | [#776](https://github.com/flisk-sh/code/pull/776) · Improved opening browsers and worktree folders on Windows and WSL. |
-
-[View external merged PRs](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged+-user%3AZabeeh-Ullah-Dev&type=pullrequests) · [All merged PRs](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged&type=pullrequests) · [Currently open PRs](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Aopen&type=pullrequests)
+**Engineering proof:** [Flisk Code #784](https://github.com/flisk-sh/code/pull/784) · Mobile tap targets increased to 44px; [Base UI #6491](https://github.com/mui/base-ui/pull/6491) · Keyboard focus restoration. Both merged upstream.
 
 ## Selected work
 
+Real project screenshots from my portfolio, with clickable demos and source links.
+
 <div align="center">
-  <a href="https://lms-zabeeh.vercel.app/"><img src="./assets/signature-project-01.svg" alt="Exact LMS: Education • Web app" width="49%" /></a>
-  <a href="https://slayyourday.vercel.app/"><img src="./assets/signature-project-02.svg" alt="SlayYourDay: Productivity • Tasks" width="49%" /></a><br />
-  <a href="https://learn-cpp-js-games.vercel.app/"><img src="./assets/signature-project-03.svg" alt="CodeVerse: Programming • DSA" width="49%" /></a>
-  <a href="https://fixnear-flax.vercel.app/"><img src="./assets/signature-project-04.svg" alt="FixNear: Local services • Prototype" width="49%" /></a><br />
-  <a href="https://expensesplit-gamma.vercel.app/"><img src="./assets/signature-project-05.svg" alt="ExpenseSplit: Finance • Shared expenses" width="49%" /></a>
-  <a href="https://github.com/Zabeeh-Ullah-Dev/ctxscan"><img src="./assets/signature-project-06.svg" alt="ctxscan: CLI • LLM context tooling" width="49%" /></a><br />
+  <a href="https://fixnear-flax.vercel.app/"><img src="./assets/studio-fixnear.webp" alt="FixNear, local services finder prototype" width="49%" /></a>
+  <a href="https://learn-cpp-js-games.vercel.app/"><img src="./assets/studio-codeverse.webp" alt="CodeVerse, programming and 200 DSA exercises; guest demo" width="49%" /></a><br />
+  <a href="https://slayyourday.vercel.app/"><img src="./assets/studio-slayyourday.webp" alt="SlayYourDay, study planning demo" width="49%" /></a>
+  <a href="https://expensesplit-gamma.vercel.app/"><img src="./assets/studio-expensesplit.webp" alt="ExpenseSplit, shared expense tracker with local sample data" width="49%" /></a><br />
+  <a href="https://lms-zabeeh.vercel.app/"><img src="./assets/studio-exact-lms.webp" alt="Exact LMS, deployed frontend; backend pending" width="49%" /></a>
+  <a href="https://github.com/Zabeeh-Ullah-Dev/ctxscan"><img src="./assets/studio-ctxscan.webp" alt="ctxscan, CLI for repository context and token budgets; illustrated example usage" width="49%" /></a>
 </div>
 
-- [**Exact LMS**](https://lms-zabeeh.vercel.app/) · Course and student workflow frontend; backend configuration is pending.
-- [**SlayYourDay**](https://slayyourday.vercel.app/) · Productivity and task management.
-- [**CodeVerse**](https://learn-cpp-js-games.vercel.app/) · Interactive programming, 200 DSA problems and algorithm learning in guest mode.
-- [**FixNear**](https://fixnear-flax.vercel.app/) · React/Vite local-service discovery and sample-booking prototype. [Source](https://github.com/Zabeeh-Ullah-Dev/FixNear)
-- [**ExpenseSplit**](https://expensesplit-gamma.vercel.app/) · Share and track expenses.
-- [**ctxscan**](https://github.com/Zabeeh-Ullah-Dev/ctxscan) · Repository context and token budgeting for LLM tools.
+| Project | Demo / source | Scope |
+| --- | --- | --- |
+| FixNear | [Demo](https://fixnear-flax.vercel.app/) · [Code](https://github.com/Zabeeh-Ullah-Dev/FixNear) | Sample providers and browser-only booking prototype |
+| CodeVerse | [Demo](https://learn-cpp-js-games.vercel.app/) · [Code](https://github.com/Zabeeh-Ullah-Dev/learn-cpp-js-games) | Interactive programming, simulated C++ and guest exercises |
+| SlayYourDay | [Demo](https://slayyourday.vercel.app/) · [Code](https://github.com/Zabeeh-Ullah-Dev/slayyourday) | Study planner demo; persistence not configured |
+| ExpenseSplit | [Demo](https://expensesplit-gamma.vercel.app/) · [Code](https://github.com/Zabeeh-Ullah-Dev/ExpenseSplit) | Local expense tracking demo |
+| Exact LMS | [Demo](https://lms-zabeeh.vercel.app/) · [Code](https://github.com/Zabeeh-Ullah-Dev/learning-management-system) | Public frontend; authentication and database pending |
+| ctxscan | [Code](https://github.com/Zabeeh-Ullah-Dev/ctxscan) | Repository-context and token-budget CLI |
 
-More work, including a real-time chat app, TaskFlow, and the earlier job application system, is available on my [portfolio](https://zabeeh-ullah.netlify.app/).
+[Explore more projects and case studies →](https://zabeeh-ullah.netlify.app/)
 
-## Developer toolkit
+## Open-source contributions
 
-![MERN toolkit: MongoDB, Express, React and Node.js](./assets/signature-stack.svg)
+**106 external merges** across **15 external repositories**, out of **168 authored PRs** (118 merged, including 12 in my own repositories; 32 open and 18 closed unmerged). Count verified January 2, 2027.
 
-**Frontend:** React · JavaScript · TypeScript · HTML · CSS · Bootstrap  
-**Backend:** Node.js · Express · REST APIs · Socket.io · PHP  
-**Data:** MongoDB · MySQL · Supabase  
-**Tools:** Git · GitHub · npm · Vite · Netlify · Vercel · VS Code
+Much of this work used AI-assisted development and testing. The linked PRs contain the actual changes, tests and review history.
 
-## Contribution activity
+| Selected contribution | What changed |
+| --- | --- |
+| [Flisk Code #784](https://github.com/flisk-sh/code/pull/784) | Seven mobile composer controls increased from 28px to 44px in synthetic browser checks, with desktop layout unchanged. |
+| [Flisk CLI #1605](https://github.com/flisk-sh/flisk-cli/pull/1605) | Consistent default HTTP port formatting for local service routes, with regression coverage. |
+| [Base UI #6491](https://github.com/mui/base-ui/pull/6491) | Restored focus to the Select trigger when Shift+Tab closes the popup. |
+| [Recharts #8563](https://github.com/recharts/recharts/pull/8563) | Replaced Brush panorama element cloning with React context. |
+| [Recharts #8356](https://github.com/recharts/recharts/pull/8356) | Exposed keyboard zoom shortcuts via ARIA. |
+| [Flisk Code #776](https://github.com/flisk-sh/code/pull/776) | Improved browser and worktree folder opening on Windows and WSL. |
+
+[External merged PRs](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged+-user%3AZabeeh-Ullah-Dev&type=pullrequests) · [All merged PRs](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged&type=pullrequests) · [Open PRs](https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Aopen&type=pullrequests)
+
+<details>
+<summary><strong>Repository breakdown and contribution activity</strong></summary>
+
+- Flisk CLI: 54 external merges
+- unslop-anything: 16
+- Flisk Code: 7
+- Other 12 repositories: 29
 
 <div align="center">
   <picture>
@@ -77,10 +75,22 @@ More work, including a real-time chat app, TaskFlow, and the earlier job applica
   </picture>
 </div>
 
-## Let's build something
+</details>
 
-<img src="assets/logo.png" alt="Zabeeh Ullah logo" width="108" align="right" />
+## Technical toolkit
 
-I'm interested in practical software engineering, open-source collaboration and research-oriented projects.
+![Core MERN toolkit: MongoDB, Express, React and Node.js](./assets/studio-stack.webp)
 
-[Portfolio](https://zabeeh-ullah.netlify.app/) · [Resume](https://zabeeh-ullah-dev.github.io/zabeeh-ullah-cv/) · [LinkedIn](https://www.linkedin.com/in/zabeeh-ullah-1b6094382/) · [Upwork](https://www.upwork.com/freelancers/~0179472960fdde189b) · [Email](mailto:zabeehullah2005@gmail.com)
+**Frontend:** React · JavaScript · TypeScript · HTML · CSS · Bootstrap  
+**Backend:** Node.js · Express.js · REST APIs · Socket.io · PHP  
+**Data:** MongoDB · MySQL · Supabase  
+**Workflow:** Git · GitHub · npm · Vite · Netlify · Vercel · VS Code  
+**Engineering practice:** Accessibility · regression testing · CI
+
+## Let's work together
+
+I'm exploring GSoC 2027, real-time communication projects and research-oriented software engineering. I'm open to internships and paid website or MERN application projects.
+
+**[Portfolio](https://zabeeh-ullah.netlify.app/) · [Resume](https://zabeeh-ullah-dev.github.io/zabeeh-ullah-cv/) · [LinkedIn](https://www.linkedin.com/in/zabeeh-ullah-1b6094382/) · [Upwork](https://www.upwork.com/freelancers/~0179472960fdde189b) · [Email](mailto:zabeehullah2005@gmail.com)**
+
+<sub>Project previews use the published portfolio's screenshots. The ctxscan terminal card is an illustration of the CLI's usage. Visual assets are stored in this repository.</sub>
