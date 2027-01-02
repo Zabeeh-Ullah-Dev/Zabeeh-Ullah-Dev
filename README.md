@@ -69,9 +69,16 @@ BS Computer Science at City University of Science &amp; Information Technology, 
 | **Recharts** | [#8356](https://github.com/recharts/recharts/pull/8356) · [#8563](https://github.com/recharts/recharts/pull/8563) | Exposed keyboard zoom shortcuts via ARIA; replaced Brush panorama element cloning with React context. |
 | **Flisk Code** | [#776](https://github.com/flisk-sh/code/pull/776) | Improved opening browsers and worktree folders on Windows and WSL. |
 
-**106 external merged PRs across 15 repositories**, including Flisk CLI (54), unslop-anything (16), Flisk Code (7) and 12 others (29). In total: 118 merged (12 in my own repositories), 32 open and 18 closed without merging.
+**106 external merged PRs across 15 repositories**, including Flisk CLI (56), unslop-anything (16), Flisk Code (7) and 12 others (27). In total: 118 merged (12 in my own repositories), 32 open and 18 closed without merging.
 
 Much of this work used AI-assisted development and testing. The linked PRs show the actual changes, review history and test evidence.
+
+<div align="center">
+<a href="https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged+-user%3AZabeeh-Ullah-Dev&amp;type=pullrequests"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zabeeh-Ullah-Dev/Zabeeh-Ullah-Dev/main/assets/native-repository-constellation-dark.svg">
+<img src="./assets/native-repository-constellation-light.svg" alt="106 external merges across 15 repositories. flisk-sh/flisk-cli: 56; erkamyaman/unslop-anything: 16; flisk-sh/code: 7; geolens-io/geolens: 5; flisk-sh/browser: 5; erkamyaman/rea-games: 3; flisk-sh/chat: 3; recharts/recharts: 2; tabler/tabler-icons: 2; mui/base-ui: 2; atomityhq/atomity-cms: 1; jannskiee/floe: 1; flisk-sh/flisk-erp-system: 1; flisk-sh/founder: 1; flisk-sh/flisk-export: 1." width="100%">
+</picture></a>
+</div>
 
 <p align="center">
 <a href="https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged+-user%3AZabeeh-Ullah-Dev&amp;type=pullrequests"><b>External merged PRs</b></a> · <a href="https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Amerged&amp;type=pullrequests">All merged PRs</a> · <a href="https://github.com/search?q=author%3AZabeeh-Ullah-Dev+is%3Apr+is%3Aopen&amp;type=pullrequests">Open PRs</a>
